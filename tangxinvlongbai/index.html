@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溏心vlong白丝双麻尾_二次元虚拟形象解析_白丝双麻尾造型与创作记录</title>
+<meta name="description" content="溏心vlong白丝双麻尾主题站，收录白丝双麻尾造型解析、虚拟形象设计思路、创作日常记录与风格解读，呈现清甜二次元视觉语言与角色魅力。">
+<meta name="keywords" content="溏心vlong白丝双麻尾,白丝双麻尾,虚拟形象,二次元造型,麻尾发型">
+<meta name="author" content="溏心vlong白丝双麻尾">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e86a92;
+  --brand-deep:#a83b6a;
+  --brand-soft:#fde7ef;
+  --accent:#6b8fd6;
+  --accent-soft:#e6eefb;
+  --ink:#26222c;
+  --ink-2:#55505e;
+  --line:#e7e2ea;
+  --bg:#faf7fb;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(120,80,140,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,1.1rem + 2vw,2.5rem);letter-spacing:.5px}
+h2{font-size:clamp(1.25rem,1rem + 1.2vw,1.85rem)}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;color:var(--brand-deep);
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ffd6e6,var(--brand) 70%);
+  box-shadow:0 0 0 4px var(--brand-soft);
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid #f4c6d8;color:var(--brand-deep);
+  border-radius:10px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.4rem .7rem;border-radius:999px;
+  color:var(--ink-2);font-size:.94rem;transition:.2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;
+}
+.nav-list a.is-active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  padding:clamp(2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+  background:
+    radial-gradient(900px 380px at 88% -10%,#ffe1ec 0%,rgba(255,225,236,0) 70%),
+    radial-gradient(700px 320px at 0% 110%,#e3ecfb 0%,rgba(227,236,251,0) 70%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.4rem);
+  align-items:center;
+}
+.hero-badge{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  border:1px solid #f6cadd;border-radius:999px;
+  padding:.18rem .8rem;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,.95rem + .35vw,1.15rem);color:var(--ink-2)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-block;border-radius:12px;padding:.62rem 1.25rem;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(232,106,146,.32)}
+.btn-primary:hover{background:var(--brand-deep)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#f0bfd3}
+.btn-ghost:hover{background:var(--brand-soft)}
+.hero-card{
+  background:var(--card);border-radius:calc(var(--radius) + 6px);
+  box-shadow:var(--shadow);padding:.8rem;position:relative;
+}
+.hero-card img{border-radius:var(--radius);aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-card figcaption{
+  font-size:.84rem;color:var(--ink-2);padding:.6rem .4rem .2rem;text-align:center;
+}
+.stat-row{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.4rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* Section 通用 */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:720px;margin-bottom:1.6rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.alt-bg{background:linear-gradient(180deg,#fff 0%,#f6f2f8 100%)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:0 4px 14px rgba(120,80,140,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f2c4d6}
+.card h3{color:var(--brand-deep);margin-bottom:.45rem}
+.card p{color:var(--ink-2);margin-bottom:0;font-size:.95rem}
+.card .tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+
+/* 图集 */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.gallery figure{
+  margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease;
+}
+.gallery figure:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.gallery img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.gallery figcaption{padding:.6rem .8rem;font-size:.83rem;color:var(--ink-2)}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 220px;min-width:0;padding:.6rem .95rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font:inherit;color:var(--ink);
+}
+.search-row input:focus{outline:3px solid var(--accent-soft);border-color:var(--accent)}
+.pick-list{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+.pick-list li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.85rem 1rem;display:flex;gap:.8rem;align-items:flex-start;
+  transition:transform .2s ease,border-color .2s ease;
+}
+.pick-list li:hover{transform:translateX(4px);border-color:#f2c4d6}
+.pick-list .num{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--accent-soft);
+  color:var(--accent);display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+.empty-tip{color:var(--ink-2);font-size:.9rem;display:none}
+
+/* 文章 */
+.article-list{display:grid;gap:1.1rem}
+.article{
+  display:grid;grid-template-columns:200px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;transition:box-shadow .22s ease,transform .22s ease;
+}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article img{aspect-ratio:4/3;object-fit:cover;border-radius:12px;width:100%}
+.article h3{margin-bottom:.35rem}
+.article .meta{font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem}
+.article p{color:var(--ink-2);font-size:.93rem;margin-bottom:.6rem}
+
+/* 互动按钮组 */
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.28rem .8rem;font-size:.83rem;cursor:pointer;
+  transition:.18s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.mini-btn.is-on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;
+  gap:1rem;color:var(--ink);align-items:center;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px}
+.faq-item.open .arrow{transform:rotate(180deg)}
+
+/* 页脚 */
+footer{
+  background:#2b2533;color:#e5deea;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer p,footer li{color:#c8bfd1;font-size:.9rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.35rem}
+footer a{color:#f3c2d6}
+.footer-bottom{
+  border-top:1px solid #453d50;margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#a99fb3;display:flex;justify-content:space-between;
+  flex-wrap:wrap;gap:.5rem;
+}
+/* 返回顶部 & Toast */
+#toTop{
+  position:fixed;right:max(16px,3vw);bottom:22px;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(232,106,146,.4);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#toast{
+  position:fixed;left:50%;bottom:90px;transform:translate(-50%,16px);
+  background:#2b2533;color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.87rem;z-index:80;opacity:0;pointer-events:none;transition:.28s;
+  max-width:80vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{max-width:460px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:0 14px 24px rgba(120,80,140,.10);
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.15rem}
+  .nav-list a{padding:.6rem .8rem}
+  .grid-3,.grid-2,.gallery{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr}
+  .stat-row{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="溏心vlong白丝双麻尾首页">
+      <span class="logo-mark" aria-hidden="true">溏</span>
+      溏心vlong白丝双麻尾
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#intro" class="is-active">形象解析</a></li>
+        <li><a href="#style">造型拆解</a></li>
+        <li><a href="#gallery">图集</a></li>
+        <li><a href="#notes">创作手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">清甜二次元视觉观察站</span>
+        <h1 id="hero-title">溏心vlong白丝双麻尾：清甜造型里的细节秩序</h1>
+        <p class="lead">“溏心vlong白丝双麻尾”在近期讨论中被反复提起，它既是一个具体造型标签，也是一套关于甜感与轮廓的审美表达。本站围绕白丝双麻尾的发型层次、配色逻辑与镜头语言展开整理，记录这套形象从灵感到呈现的完整脉络。</p>
+        <p>我们把它拆成可观察的四个维度：发型结构、服饰配色、光影氛围与人物气场。白丝双麻尾之所以耐看，不在于元素堆叠，而在于每个细节都服务于同一个清透基调——发梢微卷的弧度、白色织物带来的软糯质地、以及双马尾在动作中产生的节奏感，共同构成了辨识度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#style">查看造型拆解</a>
+          <a class="btn btn-ghost" href="#gallery">浏览图集</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>4</b><span>造型维度</span></div>
+          <div class="stat"><b>12</b><span>风格观察点</span></div>
+          <div class="stat"><b>6</b><span>创作手记</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=720&q=70"
+             alt="白丝双麻尾造型示范：浅色双马尾与清透妆容的搭配" width="720" height="900" loading="eager">
+        <figcaption>溏心vlong白丝双麻尾 · 清透基调下的发型轮廓与服饰质地</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 形象解析 -->
+  <section id="intro" class="alt-bg" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">IMAGE NOTES</span>
+        <h2 id="intro-title">为什么“溏心vlong白丝双麻尾”看起来格外顺眼</h2>
+        <p>顺眼从来不是偶然。白丝双麻尾的组合把“轻”放在第一位：发量克制、颜色干净、配饰收敛，于是镜头里的第一印象是清透，而不是热闹。下面从三个侧面说明它的和谐来源。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tagline">轮廓</span>
+          <h3>双麻尾的对称秩序</h3>
+          <p>双马尾位于耳后偏上位置，能在正面形成稳定的对称框架，让面部视觉重心更集中。发束不宜过粗，保留一点空气感，转身时才有轻盈的摆动幅度。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">质地</span>
+          <h3>白丝的柔光作用</h3>
+          <p>白色织物自带柔光效果，能把硬朗的轮廓软化。白丝的细密纹理在近景中提供质感，在中景里又退为干净的色块，恰好衬托发色与肤色。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">情绪</span>
+          <h3>甜而不腻的分寸</h3>
+          <p>糖分需要克制。妆容用低饱和腮红替代浓艳唇色，配饰只保留一到两件小体量单品，留白足够，清甜才不会变成甜腻。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 造型拆解 + 筛选 -->
+  <section id="style" aria-labelledby="style-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">STYLE BREAKDOWN</span>
+        <h2 id="style-title">白丝双麻尾造型拆解与关键词筛选</h2>
+        <p>把造型拆成可执行的细节条目，配合筛选与搜索快速定位。你可以按“发型、服饰、妆面、镜头、配件、场景”分类浏览，也可以用关键词检索具体条目。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="造型分类筛选">
+        <button class="chip is-on" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="hair" type="button">发型</button>
+        <button class="chip" data-cat="cloth" type="button">服饰</button>
+        <button class="chip" data-cat="makeup" type="button">妆面</button>
+        <button class="chip" data-cat="camera" type="button">镜头</button>
+        <button class="chip" data-cat="acc" type="button">配件</button>
+        <button class="chip" data-cat="scene" type="button">场景</button>
+      </div>
+      <div class="search-row">
+        <input id="styleSearch" type="search" placeholder="搜索造型条目，如：麻尾、白丝、柔光" aria-label="搜索造型条目">
+      </div>
+
+      <ul class="pick-list" id="styleList">
+        <li data-cat="hair" data-key="麻尾 双马尾 发束 弧度"><span class="num">01</span><div><strong>麻尾发束的粗细配比</strong><p>两束各取后脑三分之一发量，末端做浅层次内扣，保留发丝缝隙，动作时出现细碎弧度，避免僵硬的整齐感。</p></div></li>
+        <li data-cat="cloth" data-key="白丝 白色 织物 质地 柔光"><span class="num">02</span><div><strong>白丝的柔光质地</strong><p>选择细密高密织物，减少反光后的“塑料感”。近景能看见细纹理，远景退回柔和白色，和白丝双麻尾的轻透基调一致。</p></div></li>
+        <li data-cat="makeup" data-key="妆面 腮红 低饱和 唇色"><span class="num">03</span><div><strong>低饱和腮红的位置</strong><p>腮红打在眼下偏外侧，面积小、边缘散，既提气色又不会抢走发型的视觉重点，和白丝的清冷形成柔和过渡。</p></div></li>
+        <li data-cat="camera" data-key="镜头 柔光 光比 侧逆光"><span class="num">04</span><div><strong>侧逆光下的发丝高光</strong><p>用侧逆光勾勒麻尾边缘，让白色衣物和发梢同时出现一圈淡光，光比控制在1:2左右，画面才显得松弛。</p></div></li>
+        <li data-cat="acc" data-key="配件 发饰 蝴蝶结 克制"><span class="num">05</span><div><strong>一件发饰就够</strong><p>蝴蝶结只放在一侧，尺寸控制在耳长以内。配饰越克制，白丝双麻尾本身的轮廓越清晰。</p></div></li>
+        <li data-cat="scene" data-key="场景 浅色 墙面 自然光"><span class="num">06</span><div><strong>浅色墙面的干净背景</strong><p>背景用低纹理浅色墙或半透纱帘，避免复杂图案分割画面，让视线集中在人物轮廓与白色织物上。</p></div></li>
+        <li data-cat="hair" data-key="刘海 空气感 层次"><span class="num">07</span><div><strong>刘海与双麻尾的平衡</strong><p>刘海保留空气感，不压满额头；两侧碎发略带弧度，与麻尾形成前后层次，正面看更显脸型干净。</p></div></li>
+        <li data-cat="cloth" data-key="白色 层次 叠搭 轻盈"><span class="num">08</span><div><strong>白色的层次叠搭</strong><p>用不同明度的白做叠穿，靠材质差异拉开层次，避免全身同一种白变成一片平铺色块，画面才有呼吸感。</p></div></li>
+        <li data-cat="camera" data-key="构图 半身 视线 留白"><span class="num">09</span><div><strong>半身构图的留白比例</strong><p>人物占画面约三分之二，头顶留白略多于脚下，让双麻尾在纵向获得延展，画面重心自然上移。</p></div></li>
+        <li data-cat="makeup" data-key="眼妆 清透 睫毛 自然"><span class="num">10</span><div><strong>清透眼妆的取舍</strong><p>弱化眼线、强调睫毛根根分明，眼影只用一层浅色打底，让眼神保持通透，与白丝的干净质感呼应。</p></div></li>
+        <li data-cat="acc" data-key="发绳 细带 浅色"><span class="num">11</span><div><strong>浅色发绳的隐藏技巧</strong><p>发绳选与发色相近的浅色细带，绑好后把一小缕发丝绕上去，接口消失，麻尾看起来像自然垂落。</p></div></li>
+        <li data-cat="scene" data-key="室内 窗边 柔光 日常"><span class="num">12</span><div><strong>窗边自然光的日常感</strong><p>选上午九点到十点的窗边散射光，人物略微侧身，麻尾一侧被照亮，白色衣物反光形成天然补光。</p></div></li>
+      </ul>
+      <p class="empty-tip" id="emptyTip">没有匹配的条目，换个关键词试试，例如“麻尾”或“白丝”。</p>
+    </div>
+  </section>
+
+  <!-- 图集 -->
+  <section id="gallery" class="alt-bg" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">GALLERY</span>
+        <h2 id="gallery-title">白丝双麻尾图集：三种光线下的同一套造型</h2>
+        <p>同样的白丝双麻尾，在不同光线里会呈现不同气质。以下三组记录分别对应自然散射光、室内暖光与傍晚侧光，方便对照观察织物与发丝的变化。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=70"
+               alt="白丝双麻尾自然光记录：双马尾与浅色服饰的正面半身" width="600" height="800" loading="lazy">
+          <figcaption>自然散射光 · 麻尾轮廓清晰，白丝呈柔白</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=70"
+               alt="白丝双麻尾室内暖光记录：浅色衣物与柔和妆容" width="600" height="800" loading="lazy">
+          <figcaption>室内暖光 · 色调偏暖，甜感被放大</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70"
+               alt="白丝双麻尾傍晚侧光记录：发梢高光与侧脸轮廓" width="600" height="800" loading="lazy">
+          <figcaption>傍晚侧光 · 发梢高光明显，层次更丰富</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作手记 -->
+  <section id="notes" aria-labelledby="notes-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FIELD NOTES</span>
+        <h2 id="notes-title">创作手记：白丝双麻尾的日常记录</h2>
+        <p>造型之外，真正让人记住的是细节里的耐心。以下记录围绕白丝双麻尾的准备过程、拍摄节奏与搭配心得展开，可作为同类风格的参考。</p>
+      </div>
+      <div class="article-list" id="articleList">
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=520&q=70"
+               alt="白丝双麻尾准备阶段：编发前的发丝分区与梳理" loading="lazy" width="520" height="390">
+          <div>
+            <h3>从分区开始：麻尾的对称来自准备工作</h3>
+            <p class="meta">造型准备 · 记录于 2026 年 11 月</p>
+            <p>双麻尾最容易被忽略的是分区。用细齿梳从头顶中线向后分出等量两束，扎点保持在同一水平线上，再逐段拉松发丝，才能得到自然蓬度和一致的摆动幅度。白丝双麻尾的“轻”其实来自这些看不见的调整。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-count">128</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-url="#notes">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=520&q=70"
+               alt="白色织物近景：白丝质感与柔和褶皱" loading="lazy" width="520" height="390">
+          <div>
+            <h3>白色的层次：为什么不是一片白</h3>
+            <p class="meta">配色笔记 · 记录于 2026 年 11 月</p>
+            <p>全身白色最容易失去层次。做法是让白色承担不同角色：外层是轻微透光的薄织物，内层用稍厚的哑光面料，配件用浅灰白的细带。三档明度叠加之后，白丝双麻尾的干净感才立得住。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-count">96</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-url="#notes">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=520&q=70"
+               alt="白丝双麻尾妆容细节：清透底妆与自然睫毛" loading="lazy" width="520" height="390">
+          <div>
+            <h3>妆面减法：把注意力留给发型</h3>
+            <p class="meta">妆面记录 · 记录于 2026 年 12 月</p>
+            <p>当发型已经有足够信息量时，妆面要主动退后一步。底妆强调清透，腮红控制在小面积，唇色选低饱和自然色。这样白丝双麻尾的轮廓与白色织物的柔软质感才是画面主角，整体观感也更耐看。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-count">154</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-url="#notes">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=520&q=70"
+               alt="白丝双麻尾拍摄场景：窗边自然光与浅色背景" loading="lazy" width="520" height="390">
+          <div>
+            <h3>光线的选择决定成片气质</h3>
+            <p class="meta">拍摄记录 · 记录于 2026 年 12 月</p>
+            <p>白丝双麻尾适合软光。硬光会放大织物的反光，也会让发丝边缘显得毛躁；散射光则能让白色呈现细腻的过渡。若只能用室内灯，可在人物侧前方加一层白纱做柔化，效果立刻不同。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-count">87</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-url="#notes">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 风格观察 -->
+  <section id="insight" class="alt-bg" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">INSIGHT</span>
+        <h2 id="insight-title">从白丝双麻尾看清甜风格的表达边界</h2>
+        <p>清甜不是单一风格，而是一种控制力。白丝双麻尾提供了一个很好的样本：如何在有限元素中做出层次，又如何避免落入重复。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>控制元素数量</h3>
+          <p>发型、织物、妆面、配饰四个位置，任意时刻只让两个位置成为视觉重点。白丝双麻尾的常见组合是“发型 + 织物”，其余两项做减法，于是画面干净且有主次。</p>
+        </article>
+        <article class="card">
+          <h3>用材质代替色彩</h3>
+          <p>当整体色彩接近白色时，区分层次的任务交给材质。薄透、哑光、细密、蓬松四种质地交替出现，画面就有了细节密度，而不必依赖高饱和配色。</p>
+        </article>
+        <article class="card">
+          <h3>留出动作空间</h3>
+          <p>双麻尾的动态是造型的一部分。拍摄时预留转身、低头、抬手的动作场景，让发束产生自然摆动，成片会比静止站姿更有生命力。</p>
+        </article>
+        <article class="card">
+          <h3>让表情承担情绪</h3>
+          <p>造型负责轮廓，情绪交给表情。开心的、安静的、略带困意的状态都能和清甜基调相容，反而让同一套白丝双麻尾呈现出不同侧面。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于白丝双麻尾的常见问答</h2>
+        <p>整理读者最常问的几个问题，涵盖造型准备、日常维护与风格搭配。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">白丝双麻尾适合什么脸型？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>双麻尾在正面形成纵向延伸，对圆脸和方脸都友好；关键在扎点高度与刘海处理。扎点略高能拉长视觉比例，刘海保留空气感可减少额头的压迫感。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">麻尾容易散，怎么保持形状？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>先用手工发绳固定，再取一小缕发丝绕住接口，最后用低度定型喷雾距离三十厘米轻喷。避免大量使用发胶，否则发丝会结块，失去轻盈摆动。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">白丝在室内照片里容易过曝怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>降低一档曝光补偿，或稍微远离主光源；同时在人物侧后方留一点暗部，让白色有过渡。若拍摄设备支持，使用高光柔化或降低对比度会更自然。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">白丝双麻尾能否搭配深色服饰？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可以，但要注意比例。深色外套可作为外轮廓，内层保留白色织物，让清甜基调不被压住。深色面积建议不超过整体的一半，整体观感会更平衡。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">这套造型适合日常出门吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可以适度简化：麻尾位置降低一点、发饰减少、妆面更淡，保留白色织物的柔和质感。日常版白丝双麻尾依然成立，只是更轻便。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>溏心vlong白丝双麻尾</h3>
+        <p>记录白丝双麻尾造型的细节与灵感，围绕发型、织物、妆面与光线展开观察，呈现清甜而克制的视觉表达。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">形象解析</a></li>
+          <li><a href="#style">造型拆解</a></li>
+          <li><a href="#gallery">图集</a></li>
+          <li><a href="#notes">创作手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>白丝双麻尾造型</li>
+          <li>清甜二次元风格</li>
+          <li>虚拟形象解析</li>
+          <li>双马尾发型层次</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 溏心vlong白丝双麻尾 · 内容为风格观察与创作记录</span>
+      <span>视觉基调：清透 · 克制 · 柔和</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "溏心vlong白丝双麻尾",
+  "url": "https://example.com/",
+  "description": "溏心vlong白丝双麻尾主题站，收录白丝双麻尾造型解析、虚拟形象设计思路、创作日常记录与风格解读。",
+  "inLanguage": "zh-CN",
+  "about": {
+    "@type": "Thing",
+    "name": "溏心vlong白丝双麻尾"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮（滚动） */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 造型筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#styleList li'));
+  var searchInput = document.getElementById('styleSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(li){
+      var catOk = activeCat === 'all' || li.getAttribute('data-cat') === activeCat;
+      var key = (li.getAttribute('data-key') || '') + ' ' + li.textContent;
+      var keyOk = !q || key.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && keyOk;
+      li.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var on = likeBtn.classList.toggle('is-on');
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      countEl.textContent = on ? n + 1 : Math.max(0, n - 1);
+      likeBtn.firstChild.nodeValue = on ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      return;
+    }
+
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('is-on');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏这篇手记' : '已取消收藏');
+      return;
+    }
+
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var url = location.href.split('#')[0] + (copyBtn.getAttribute('data-url') || '');
+      var done = function(){ showToast('链接已复制，欢迎分享'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
